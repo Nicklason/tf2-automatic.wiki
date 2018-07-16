@@ -43,7 +43,7 @@ Once it is done installing (should only take a few seconds), then it is really j
 
 This will navigate to the bot.
 
-Install the modules by writing `npm install`, it will take a few seconds to install the modules. Remember to follow the **phantom installation guide** when you are done.
+Install the modules by writing `npm install`, it will take a few seconds to install the modules. Remember to follow the [phantom installation guide](https://github.com/Nicklason/tf2-automatic/wiki/Setup-on-Linux#phantomjs-installation) when you are done.
 
 # Uploading files
 Now you want to upload the `temp` folder to the VPS. We'll do that using FileZilla.
