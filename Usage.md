@@ -31,3 +31,8 @@ If your friendslist is full, you can clear it by doing `!removefriends`, this wi
 To use Backpack Expanders, use the `use` command: `!use name=Backpack Expander&amount=1`.
 
 There is no command to donate / buy premium from www.backpack.tf, you need to do this manually.
+
+# Listings
+You might have added an item to the pricelist, but it is not listed on the site. There can be many reasons to why it is not there, but the most common one is simply that your bot did make the listing, but it is hidden because it does not have enough metal / keys in its inventory.
+
+Another reason can be that www.backpack.tf has not updated your inventory yet, so a buy or sell order is not made. All you can do here is wait for the inventory to be updated on the site.
