@@ -25,3 +25,9 @@ All options, except for the `name`, has a default value. They are: `quality=Uniq
 Updating works the same way, but you need to write out the exact name of the item you want to update.
 
 If you want to stop banking Team Captains, then do `!remove items=The Team Captain`. It will remove the item from your pricelist and remove all listings that you have for the item on www.backpack.tf.
+
+If your friendslist is full, you can clear it by doing `!removefriends`, this will remove all friends that the bot has.
+
+To use Backpack Expanders, use the `use` command: `!use name=Backpack Expander&amount=1`.
+
+There is no command to donate / buy premium from www.backpack.tf, you need to do this manually.
