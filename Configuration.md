@@ -20,3 +20,5 @@ Lastly you should add your own steamid64 to the `owners` list. You need to do th
 You should **NOT** include `<>` in your config, it is meant to show you what to paste in there.
 
 When you have configured the bot, try and run. You do that by double-clicking on the `automatic.bat` file, or by running the bot by writing `node automatic.js` in the cmd / terminal. If the bot goes online and shows as being in-game **tf2-automatic**, then you know that you have done something right.
+
+If you ever decide to update the config, you will need to restart the bot for the changes to take place. See the [installation guide](https://github.com/Nicklason/tf2-automatic/wiki/Installation#updating) on how to update the bot, it explains you how to restart the bot.
