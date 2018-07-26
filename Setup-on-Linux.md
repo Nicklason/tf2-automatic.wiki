@@ -1,7 +1,7 @@
 This guide will go through how to set up your **tf2-automatic** bot up on a VPS to run 24/7.
 
 # Getting a VPS
-I recommend using Digitalocean, as it is very easy to set up a VPS. If you havn't made an account already, then you can sign up with [this link](https://m.do.co/c/25781921f304) and get $10 to work with. It is enough to have it for two months, if you want to run it for longer, then you'll need to pay for it.
+I recommend using Digitalocean, as it is very easy to set up a VPS. If you haven't made an account already, then you can sign up with [this link](https://m.do.co/c/25781921f304) and get $10 to work with. It is enough to have it for two months, if you want to run it for longer, then you'll need to pay for it.
 
 Once you have created your account, go to https://cloud.digitalocean.com/droplets/new and create a droplet. Choose Ubuntu 16.04 or 18.04, and select the $5 plan, it is more than enough to run a single bot with, if not multiple. Choose a region that suits you, maybe enable monitoring if you want to see graphs of your usage. Once you have everything configured, proceed to click on "Create".
 
@@ -65,7 +65,7 @@ To install `pm2`, write `npm install pm2 -g` in the terminal.
 
 Once installed, make sure that you have stopped the bot if you have it running somewhere else, if you don't, then you'll be in for a treat, not a good treat, it's a bad treat, don't run the bot twice with the same account. Ok? Cool.
 
-Once installed, navigate to the `tf2-automatic` folder if you havn't already, and write `pm2 start automatic.js`. This will start the bot in the background. You can see the bot start by using writing `pm2 monit` (to exit again, press `q`, or `ctrl + c`).
+Once installed, navigate to the `tf2-automatic` folder if you haven't already, and write `pm2 start automatic.js`. This will start the bot in the background. You can see the bot start by using writing `pm2 monit` (to exit again, press `q`, or `ctrl + c`).
 
 To ensure that the bot will always be on (as long as the VPS is running), write `pm2 startup`. This command will make `pm2` start when your VPS starts, and it will run all saved processes. To save your processes, write `pm2 save`.
 
