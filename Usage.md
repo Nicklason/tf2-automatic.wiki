@@ -12,7 +12,7 @@ To manage the the items you bank, and their prices, you have the commands `add`,
 
 The way that the commands are structured, is that you have many different parameters that you can give them, and it has to be written in a specific way.
 
-For example, ff you want to bank Team Captains, then you want to use the `add` command to add the item to your pricelist. It will look like this `!add name=The Team Captain&limit=2`. It will add an The Team Captain to your pricelist, and it will max keep 2 of them.
+For example, if you want to bank Team Captains, then you want to use the `add` command to add the item to your pricelist. It will look like this `!add name=The Team Captain&limit=2`. It will add an The Team Captain to your pricelist, and it will max keep 2 of them.
 
 In the example above, you use the parameters `name` and `limit`, there are many more for the `add` command: `name`, `quality`, `craftable`, `killstreak`, `australium`, `effect`, `autoprice`, `buy_metal`, `buy_keys`, `sell_metal`, `sell_keys` and `limit`.
 
