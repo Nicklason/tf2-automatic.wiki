@@ -15,7 +15,7 @@ NPM (Node Package Manager) is used to download and install the NodeJS modules th
 
 Once NodeJS is installed, go to the folder and install the modules by double-clicking on the install.bat file. If you are not using Windows - Navigate to the folder and use the command `npm install`.
 
-You've now installed the source, and its dependencies. You are now ready to configure the bot, proceed to the [configuration guide](https://github.com).
+You've now installed the source, and its dependencies. You are now ready to configure the bot, proceed to the [configuration guide](https://github.com/Nicklason/tf2-automatic/wiki/Configuration).
 
 # Updating
 When a change has been pushed to the repository, you want to update the bot for the changes to take place. You can do this by downloading the bot again, and replacing the `temp` folder. If you're using `git`, then navigate to the bot and type `git pull`. This will pull any changes from the repository to your repository, you don't need to replace any files when doing this.
