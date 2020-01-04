@@ -14,7 +14,7 @@ Download Git from https://git-scm.com/
 
 ### Mac / Linux
 
-Git should already be installed, check if by opening the terminal and using the command `git -v`.
+Git should already be installed, check if it is by opening the terminal and using the command `git -v`.
 
 ## NodeJS
 
