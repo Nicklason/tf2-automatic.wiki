@@ -1,23 +1,31 @@
 This page will go through how to download the bot and other tools.
 
-# Download and install Git
+# Download and install required programs
+
+## Git
 
 The way you download the bot is by using Git. Git is a distributed version-control system for tracking changes in source code during software development (https://en.wikipedia.org/wiki/Git).
 
-## Windows
+(You don't need to use Git to download the bot, but it makes it a lot easier to update the bot)
+
+### Windows
 
 Download Git from https://git-scm.com/
 
-## Mac / Linux
+### Mac / Linux
 
 Git should already be installed, check if by opening the terminal and using the command `git -v`.
 
-# Downloading the bot
+## NodeJS
 
-Once you have installed Git, open a command prompt or a terminal and navigate to the location where you want the bot to be saved. You can always move the folder to a different location, but for this example we will use the desktop. Write `cd Desktop` in the console and hit enter, then you should see it says `C:\Users\<Your Username>\Desktop>`.
-
-# Download and install NodeJS
-
-## Windows / Mac / Linux
+#### Windows / Mac / Linux
 
 Download from https://nodejs.org/.
+
+# Downloading the bot
+
+Once you have installed Git, open a command prompt or a terminal and navigate to the location where you want the bot to be saved. You can always move the folder to a different location, but for this example we will use the desktop. Write `cd Desktop` in the console and hit enter, then you should see it says something like `C:\Users\<Your Username>\Desktop>`. When at the desktop, use the command `git clone https://github.com/Nicklason/tf2-automatic.git`. Once it is done cloning, then the bot has been downloaded to a new folder called `tf2-automatic`.
+
+# Installing modules
+
+When the bot has been downloaded you need to install the modules. Do this by navigating to the tf2-automatic folder with the command prompt or a terminal and using the command `npm install`.
