@@ -20,4 +20,4 @@ The bot is made in a way so that you need to only give it an account and it will
 
 # Running the bot
 
-For how to run the bot, got to [Running the bot]().
+For how to run the bot, go to [Running the bot](https://github.com/Nicklason/tf2-automatic/wiki/Running-the-bot).
