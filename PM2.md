@@ -52,17 +52,13 @@ If you have started the bot using the ecosystem file before, then you can simply
 pm2 start tf2-automatic
 ```
 
-You can see your currently running processe using the command
+Once you have started the bot for the first time, you should then save the process using the command
 
 ```
-pm2 list
+pm2 save
 ```
 
-And see the logs using the command
-
-```
-pm2 logs
-```
+This will save the process so that when you restart the processes will be saved, if you have enabled startup, they will also start on startup (does not work on Windows).
 
 # Stopping the bot
 
@@ -83,7 +79,7 @@ pm2 stop ecosystem.json
 If you change the environment variables you need to use the following command to update them. Remember to be inside the bot folder because that is where the ecosystem file is located.
 
 ```
-pm2 reload ecosystem.json --update-env
+pm2 restart ecosystem.json --update-env
 ```
 
 This will update the environment variables and restart the bot.
