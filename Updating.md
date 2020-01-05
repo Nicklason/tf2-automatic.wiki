@@ -6,7 +6,7 @@ Open the command prompt or a terminal and navigate to the tf2-automatic folder. 
 
 After pulling the changes and installing the dependencies, then restart the bot. You do this by closing the command prompt / terminal the bot is running in, and then start the bot again by opening a new command prompt / terminal, navigating to the bot, and using `npm start`.
 
-If you're running the bot using PM2, then you need to restart the bot through PM2. Simply restart the bot using the command `pm2 restart <name of process>`. The name of the process should be tf2-automatic. For more help with PM2, please go to https://github.com/Nicklason/tf2-automatic/wiki/PM2.
+If you're running the bot using PM2, then you need to restart the bot through PM2. Simply restart the bot using the command `pm2 restart <name of process>`. The name of the process should be tf2-automatic. For more help with PM2, please go to the [PM2 wiki](https://github.com/Nicklason/tf2-automatic/wiki/PM2).
 
 ## Possible errors
 
