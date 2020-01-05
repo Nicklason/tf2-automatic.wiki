@@ -6,7 +6,7 @@ The bot is configured through environment variables. These variables can be set 
 
 Create a new file inside the tf2-automatic folder and call it `.env` and add the variables like in the [template.env](https://github.com/Nicklason/tf2-automatic/blob/master/template.env) file.
 
-An alternative to environment files the [PM2 ecosystem file]().
+An alternative to environment files is the [PM2 ecosystem file](https://github.com/Nicklason/tf2-automatic/wiki/PM2).
 
 ## Required
 
