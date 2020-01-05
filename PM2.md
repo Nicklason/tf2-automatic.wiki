@@ -1,0 +1,89 @@
+PM2 is a daemon process manager that will help you manage and keep your application online 24/7 (https://pm2.keymetrics.io/).
+
+# Installing PM2
+
+PM2 needs to be installed globally on your system.
+
+```
+npm install -g pm2
+```
+
+If you're on a VPS and the above command doesn't work, then you probably don't have the permission required to install it globally. Run it with sudo instead
+
+```
+sudo npm install -g pm2
+```
+
+PM2 needs to run all the time, this command will make PM2 start when your system boots
+
+```
+pm2 startup
+```
+
+# Ecosystem file
+
+PM2 has a way to start a script from a file, there is a [template](https://github.com/Nicklason/tf2-automatic/blob/master/template.ecosystem.json) that shows what this file should look like. The file contains settings for how PM2 should run the process, and the environment files that the script will run with.
+
+Create a new file and call it `ecosystem.json` and paste in the template. If you are running the bot on a Linux VPS, then you can set `shutdown_with_message` to `false`.
+
+# Environment variables
+
+Configure the bot with the environment variables inside the ecosystem file, see the [configuration guide](https://github.com/Nicklason/tf2-automatic/wiki/Configuration#environment-variables) for information on the environment variables.
+
+# Starting the bot
+
+Delete the `.env` file if you have made one, the ecosystem file will contain the environment variables from now on.
+
+Navigate to the bot folder
+
+```
+cd <path to bot folder>
+```
+
+and use the command
+
+```
+pm2 start ecosystem.json
+```
+
+If you have started the bot using the ecosystem file before, then you can simply use the name of the process instead.
+
+```
+pm2 start tf2-automatic
+```
+
+You can see your currently running processe using the command
+
+```
+pm2 list
+```
+
+And see the logs using the command
+
+```
+pm2 logs
+```
+
+# Stopping the bot
+
+Use the command
+
+```
+pm2 stop tf2-automatic
+```
+
+or navigate to the bot folder and use the command
+
+```
+pm2 stop ecosystem.json
+```
+
+# Updating environment variables
+
+If you change the environment variables you need to use the following command to update them. Remember to be inside the bot folder because that is where the ecosystem file is located.
+
+```
+pm2 reload ecosystem.json --update-env
+```
+
+This will update the environment variables and restart the bot.
