@@ -78,8 +78,22 @@ pm2 stop ecosystem.json
 
 If you change the environment variables you need to use the following command to update them. Remember to be inside the bot folder because that is where the ecosystem file is located.
 
+PM2 is a bit biggy when it comes to updating environment variables, they say that this will work but that is not always the case:
+
 ```
 pm2 restart ecosystem.json --update-env
+```
+
+If it doesn't work, then try:
+
+```
+pm2 restart ecosystem.json --update-env --env production
+```
+
+or
+
+```
+pm2 restart ecosystem.json --only tf2-automatic
 ```
 
 This will update the environment variables and restart the bot.
