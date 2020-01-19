@@ -2,11 +2,11 @@ This page will go through how to set up the bot on a Linux server so that it wil
 
 # Getting a VPS
 
-You can get a VPS from many different providers, but I recommend getting one from DigitalOcean. If you haven't made an account already, then you can use [this link](https://m.do.co/c/25781921f304) and get $10 worth of site credits which is enough to run the bot for two months.
+You can get a VPS from many different providers, but I recommend getting one from DigitalOcean. If you haven't made an account already, then you can use [this link](https://m.do.co/c/25781921f304) and get $100 that expire after 2 months.
 
 Once you have created an account or signed in using an existing one, go to https://cloud.digitalocean.com/droplets/new and create a droplet.
 * Choose higest version Ubuntu LTS version (is 19.04 as of writing this)
-* Select the standard $5 plan - This will be enough to run the bot with, you can even run multiple.
+* Select the standard $5 plan - This will be enough to run the bot with, you can even run multiple on the same server.
 * Choose a region in which the VPS will be located.
 * Choose authentication method, one-time password is easy but vulnerable (you can always set up an SSH key later)
 * No volume or backups is needed
