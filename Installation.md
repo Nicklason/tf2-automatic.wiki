@@ -29,3 +29,14 @@ Once you have installed Git, open a command prompt or a terminal and navigate to
 # Installing modules
 
 When the bot has been downloaded you need to install the modules. Do this by navigating to the tf2-automatic folder with the command prompt or a terminal and using the command `npm install`.
+
+# Compiling source
+
+The bot is made with typescript. This means that you need to compile the source code to be able to run it. When using `npm install` it should install typescript globally, then install the dependencies, and then compile the source.
+
+Steps to compile the source:
+1. Install typescript using `npm install typescript@latest -g`
+2. Install dependencies using `npm install`
+3. Compile the source using `tsc -p .`
+
+The compiled code will now be in inside a folder called dist.
