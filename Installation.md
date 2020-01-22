@@ -32,7 +32,7 @@ When the bot has been downloaded you need to install the modules. Do this by nav
 
 # Compiling source
 
-The bot is made with typescript. This means that you need to compile the source code to be able to run it. When using `npm install` it should install the dependencies and then compile the source. If that doesn't work then see the steps below.
+The bot is made with typescript. This means that you need to compile the source code to be able to run it.
 
 Steps to compile the source:
 1. Install typescript using `npm install typescript@latest -g` if you haven't already
