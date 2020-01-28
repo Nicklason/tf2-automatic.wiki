@@ -44,6 +44,6 @@ If you are on a VPS and you might need to use `sudo npm install typescript@lates
 
 The compiled code will now be in inside a folder called dist.
 
-#
+***
 
-[Next step](https://github.com/Nicklason/tf2-automatic/wiki/Configuration)
+Click [here](https://github.com/Nicklason/tf2-automatic/wiki/Configuration) to see how to configure the bot.
