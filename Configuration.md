@@ -16,6 +16,8 @@ You are only required to add 4 variables, they are `STEAM_ACCOUNT_NAME`, `STEAM_
 
 The bot is made in a way so that you only need to give it an account and it will do the rest for you. If the environment variables `BPTF_ACCESS_TOKEN` or `BPTF_API_KEY` are missing, then the bot will sign in to backpack.tf by itself and get the API key and access token. The bot will also set the trade offer url on backpack.tf, meaning that you don't need to sign in to backpack.tf at all to set up the bot.
 
-# Running the bot
 
-For how to run the bot, go to [Running the bot](https://github.com/Nicklason/tf2-automatic/wiki/Running-the-bot).
+***
+
+
+Click [here](https://github.com/Nicklason/tf2-automatic/wiki/Running-the-bot) to see how to run the bot.
