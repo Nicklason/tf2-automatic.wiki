@@ -19,3 +19,9 @@ This is a temporary error, it depends on the error code what you should do, but 
 ## Other errors
 
 Check the [GitHub issues](https://github.com/Nicklason/tf2-automatic/issues) to see if someone has gotten the error before, if not, then please create an issue with the error.
+
+
+***
+
+
+Click [here](https://github.com/Nicklason/tf2-automatic/wiki/Setup-on-VPS) to see how to set up the bot on a VPS to run it 24/7.
