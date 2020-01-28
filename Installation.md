@@ -1,6 +1,6 @@
 This page will go through how to download the bot and other tools.
 
-# Download and install required programs
+# Downloading and installing the required programs
 
 ## Git
 
