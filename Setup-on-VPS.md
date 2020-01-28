@@ -5,7 +5,7 @@ This page will go through how to set up the bot on a Linux server so that it wil
 You can get a VPS from many different providers, but I recommend getting one from DigitalOcean. If you haven't made an account already, then you can use [this link](https://m.do.co/c/25781921f304) and get $100 that expire after 2 months.
 
 Once you have created an account or signed in using an existing one, go to https://cloud.digitalocean.com/droplets/new and create a droplet.
-* Choose higest version Ubuntu LTS version (is 19.04 as of writing this)
+* Choose the higest Ubuntu LTS version (19.04 as of writing this)
 * Select the standard $5 plan - This will be enough to run the bot with, you can even run multiple on the same server.
 * Choose a region in which the VPS will be located.
 * Choose authentication method, one-time password is easy but vulnerable (you can always set up an SSH key later)
@@ -14,7 +14,7 @@ Once you have created an account or signed in using an existing one, go to https
 
 If you chose the one-time password authentication, you will then receive an email with the IP, username and password.
 
-# Connecting to VPS
+# Connecting to your VPS
 
 You need an SSH client to connect to the VPS. Go to https://www.putty.org/ and download the installation file. Once it is downloaded, run the file and go through the installation process.
 
@@ -26,7 +26,7 @@ When putty has been installed, run it and do the following:
 
 You're now connect and signed in to the VPS.
 
-# Download NodeJS
+# Downloading NodeJS
 
 Connect to the VPS and sign in.
 
