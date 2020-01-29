@@ -40,7 +40,7 @@ Steps to compile the source:
 If you are on a VPS and you might need to use `sudo npm install typescript@latest -g`
 
 2. Install dependencies using `npm install`
-3. Compile the source using `tsc -p .`
+3. Compile the source using `tsc -p .` (remember the dot)
 
 The compiled code will now be in inside a folder called dist.
 
