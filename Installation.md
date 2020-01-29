@@ -36,13 +36,20 @@ The bot is made with typescript. This means that you need to compile the source 
 
 Steps to compile the source:
 1. Install typescript using `npm install typescript@latest -g`
-
-If you are on a VPS and you might need to use `sudo npm install typescript@latest -g`
-
 2. Install dependencies using `npm install`
-3. Compile the source using `tsc -p .` (remember the dot)
+3. Compile the source using `tsc -p .` or `npm run compile`
 
 The compiled code will now be inside a folder called dist.
+
+## Possible errors
+
+### `npm install typescript@latest -g` failed
+
+This is most likely because you are missing the permissions to install typescript globally. If you are on a VPS, then use `sudo npm install typescript@latest -g`.
+
+### `tsc -p .` failed
+
+You probably forgot the dot.
 
 ***
 
