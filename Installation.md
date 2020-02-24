@@ -46,15 +46,9 @@ When the bot has been downloaded you need to install the modules. Do this by nav
 
 # Compiling source
 
-If you already have installed TypeScript, then `npm install` will compile the code. `npm run compile` can also be used to compile the source.
+If you already have installed TypeScript, then `npm build` will compile the code. If you haven't then see [Installing TypeScript](https://github.com/Nicklason/tf2-automatic/wiki/Installation#installing-typescript).
 
-If you haven't installed TypeScript then see [Installing TypeScript](https://github.com/Nicklason/tf2-automatic/wiki/Installation#installing-typescript).
-
-Step by step to compile the source:
-
-1. Install latest version of TypeScript if you haven't already using `npm install typescript@latest -g`
-2. Install dependencies using `npm install`
-3. Compile the source using `tsc`, `tsc -p .` or `npm run compile`
+Compile the source using `npm run build`
 
 The compiled code will now be inside a folder called dist.
 
@@ -63,10 +57,6 @@ The compiled code will now be inside a folder called dist.
 ### `npm install typescript@latest -g` failed
 
 This is most likely because you are missing the permissions to install typescript globally. If you are on a VPS, then use `sudo npm install typescript@latest -g`.
-
-### `tsc -p .` failed
-
-You probably forgot the dot.
 
 ***
 
