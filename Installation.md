@@ -24,7 +24,21 @@ Download from https://nodejs.org/.
 
 # Downloading the bot
 
-Once you have installed Git, open a command prompt or a terminal and navigate to the location where you want the bot to be saved. You can always move the folder to a different location, but for this example we will use the desktop. Write `cd Desktop` in the console and hit enter, then you should see it says something like `C:\Users\<Your Username>\Desktop>`. When at the desktop, use the command `git clone https://github.com/Nicklason/tf2-automatic.git`. Once it is done cloning, then the bot has been downloaded to a new folder called `tf2-automatic`.
+Once you have installed Git then you can follow these steps.
+
+Open a command prompt or terminal and navigate to where you want the bot to be located. This location can always be changed later on. In this example we just use the Desktop.
+
+`cd Desktop` to navigate to the Desktop.
+
+Use `git clone https://github.com/Nicklason/tf2-automatic.git --branch master` to clone the repository and choose the master branch. The master branch contains released code and is considered to be stable.
+
+Once it has been cloned a new folder will be made called `tf2-automatic`.
+
+# Installing TypeScript
+
+The bot is made with TypeScript. This means that you need to compile the source code to be able to run it.
+
+`npm install typescript@latest -g` will install TypeScript.
 
 # Installing modules
 
@@ -32,12 +46,15 @@ When the bot has been downloaded you need to install the modules. Do this by nav
 
 # Compiling source
 
-The bot is made with typescript. This means that you need to compile the source code to be able to run it.
+If you already have installed TypeScript, then `npm install` will compile the code. `npm run compile` can also be used to compile the source.
 
-Steps to compile the source:
-1. Install typescript using `npm install typescript@latest -g`
+If you haven't installed TypeScript then see [Installing TypeScript](https://github.com/Nicklason/tf2-automatic/wiki/Installation#installing-typescript).
+
+Step by step to compile the source:
+
+1. Install latest version of TypeScript if you haven't already using `npm install typescript@latest -g`
 2. Install dependencies using `npm install`
-3. Compile the source using `tsc -p .` or `npm run compile`
+3. Compile the source using `tsc`, `tsc -p .` or `npm run compile`
 
 The compiled code will now be inside a folder called dist.
 
