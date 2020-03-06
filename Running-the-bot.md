@@ -1,6 +1,6 @@
 # Run through command prompt / terminal
 
-Once you have downloaded the bot, installed the dependencies, and created the config, you can then run the bot. You do this by navigating to the tf2-automatic folder using the command prompt or terminal, and writing `npm start` into it.
+Once you have downloaded the bot, installed the dependencies, and created the config, you can then run the bot. You do this by navigating to the tf2-automatic folder using the command prompt or terminal, and writing `node dist/app.js` into it.
 
 # Errors on startup
 
