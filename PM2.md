@@ -78,7 +78,7 @@ pm2 stop ecosystem.json
 
 If you change the environment variables you need to use the following command to update them. Remember to be inside the bot folder because that is where the ecosystem file is located.
 
-PM2 is a bit biggy when it comes to updating environment variables, they say that this will work but that is not always the case:
+PM2 is a bit buggy when it comes to updating environment variables, they say that this will work but that is not always the case:
 
 ```
 pm2 restart ecosystem.json --update-env
