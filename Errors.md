@@ -1,0 +1,61 @@
+# WORK ON PROGRESS
+This page contains common errors and ways to fix them.
+
+# Table of Contents
+
+- [Steam Desktop Authenticator](#steamdesktopauthenticator)
+     - [Where are my account secrets?](#wherearemyaccountsecrets)
+     - [Decrypting and Encrypting](#decryptingandencrypting)
+- [Startup errors](#startuperrors)
+   - [Missing required enviroment variable](#missingrequiredenviromentvariable)
+   - [Unknown SteamID input format](#unknownsteamidinputformat)
+   - [Access denied](#accessdenied)
+   - [Could not get account limitations](#couldnotgetaccountlimitations)
+   - [Unexpected token in JSON](#unexpectedtokeninjson)
+   
+# Steam Desktop Authenticator
+Steam Desktop Authenticator is a a desktop implementation of Steam's mobile authenticator app. Which you can use if you for example do not have a phone, or if you need easy access to your account secrets for a bot account.  
+You can download it [here](https://github.com/Jessecar96/SteamDesktopAuthenticator)  
+
+### Where are my account secrets?
+You can find your `shared_secret` and `identity_secret` by going to your Steam Desktop Authenticator folder, then into the `maFiles` folder. Here you will find  account files. Find the one with your steamID and open it.  
+If you are unable to read anything, your file is likely encrypted. Check out [Decrypting and Encrypting](#decryptingandencrypting) below.  
+If it is not encrypted, simply copy and paste the `shared_secret` and `identity_secret` into your bots `ecosystem.json` or `.env` file. Depends on which one you are using.  
+
+### Decrypting and Encrypting
+If your file is encrypted, meaning the contents probably look something like `AJHSASJLDHASKLJHD87ASDASLNJ3S...`, you can decrypt it by opening Steam Desktop Authenticator, clicking `Setup Encryption` on the top right, entering your passkey and then click `Accept` 2 more times, without entering in a new passkey.  
+Now re-open your maFile. You should be able to get your secrets now.  
+
+# Startup errors
+### Missing required enviroment variable
+When updating your enviromental variables, almost make sure you restart the bot with the `--update-env` option if you are using PM2. As explained [here](https://github.com/Nicklason/tf2-automatic/wiki/PM2#updating-environment-variables) 
+##### ecosystem.json
+You need to make sure your file is **NOT** called `ecosystem.template.json`. It needs to be `ecosystem.json`.  
+
+##### .env
+Before trying to fix this error, you should [enable viewing file extensions](https://fileinfo.com/help/windows_10_show_file_extensions).  
+MAKE SURE THE FILE IS NOT CALLED `config.env` OR `bot.env` OR ANYTHING. JUST `.env`.  
+If your computer does not allow you to name it `.env`, simply call it `.env.` (with the extra `.`).
+
+### Unknown SteamID input format
+In your `.env` or `ecosystem.json`, the `ADMINS` and `KEEP` options need to have valid SteamID64's in them. For example: `76561198144346135` is a valid SteamID64.  
+You can find this on [SteamRep](https://steamrep.com/) or on your [Backpack.tf profile](https://backpack.tf/my)
+
+### Access denied
+Your steam accounts needs to be steam premium. You can do this by adding 5$ to your steam account [here](https://store.steampowered.com/steamaccount/addfunds)
+
+### Could not get account limitation
+As it says in the console with the message about the error, set `SKIP_ACCOUNT_LIMITATIONS` to `true` in your `.env` or `ecosystem.json`.
+
+### Unexpected token in JSON
+There are multiple cases where this may happen. If your error looks somewhat like this: ![https://i.imgur.com/mKMp3i5.png](https://i.imgur.com/mKMp3i5.png "error")  
+Then something went wrong with your `polldata.json` file. This is located in the `tf2-automatic/files/{your steamid}/` folder. Simply deleting it will fix the issue.
+
+If the error is bigger, and starts with 
+```cmd
+SyntaxError: Unexpected token o in JSON at position 1
+    at JSON.parse (<anonymous>)
+    at new Bot (C:\Users\Name\Desktop\Edited\dist\classes\Bot.js:74:72)
+```
+Or somethign similar, then you did not set your `ALERTS` properly in your `.env` or `ecosystem.json`.  
+It is supposed to look like `["trade"]` or `["none"]`. This error usually happens if you forget the `[]` brackets.
