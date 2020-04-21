@@ -59,5 +59,5 @@ SyntaxError: Unexpected token o in JSON at position 1
     at JSON.parse (<anonymous>)
     at new Bot (C:\Users\Name\Desktop\Edited\dist\classes\Bot.js:74:72)
 ```
-Or somethign similar, then you did not set your `ALERTS` properly in your `.env` or `ecosystem.json`.  
+Or something similar, then you did not set your `ALERTS` properly in your `.env` or `ecosystem.json`.  
 It is supposed to look like `["trade"]` or `["none"]`. This error usually happens if you forget the `[]` brackets.
