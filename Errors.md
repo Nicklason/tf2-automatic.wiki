@@ -3,15 +3,17 @@ This page contains common errors and ways to fix them.
 
 # Table of Contents
 
-- [Steam Desktop Authenticator](#steamdesktopauthenticator)
-     - [Where are my account secrets?](#wherearemyaccountsecrets)
-     - [Decrypting and Encrypting](#decryptingandencrypting)
-- [Startup errors](#startuperrors)
-   - [Missing required enviroment variable](#missingrequiredenviromentvariable)
-   - [Unknown SteamID input format](#unknownsteamidinputformat)
-   - [Access denied](#accessdenied)
-   - [Could not get account limitations](#couldnotgetaccountlimitations)
-   - [Unexpected token in JSON](#unexpectedtokeninjson)
+- [Steam Desktop Authenticator](#steam-desktop-authenticator)
+     - [Where are my account secrets?](#where-are-my-account-secrets)
+     - [Decrypting and Encrypting](#decrypting-and-encrypting)
+- [Startup errors](#startup-errors)
+   - [Missing required enviroment variable](#missing-required-enviroment-variable)
+      - [ecosystem.json](#ecosystemjson)
+      - [.env](#env)
+   - [Unknown SteamID input format](#unknown-steamid-input-format)
+   - [Access denied](#access-denied)
+   - [Could not get account limitations](#could-not-get-account-limitations)
+   - [Unexpected token in JSON](#unexpected-token-in-json)
    
 # Steam Desktop Authenticator
 Steam Desktop Authenticator is a a desktop implementation of Steam's mobile authenticator app. Which you can use if you for example do not have a phone, or if you need easy access to your account secrets for a bot account.  
@@ -44,7 +46,7 @@ You can find this on [SteamRep](https://steamrep.com/) or on your [Backpack.tf p
 ### Access denied
 Your steam accounts needs to be steam premium. You can do this by adding 5$ to your steam account [here](https://store.steampowered.com/steamaccount/addfunds)
 
-### Could not get account limitation
+### Could not get account limitations
 As it says in the console with the message about the error, set `SKIP_ACCOUNT_LIMITATIONS` to `true` in your `.env` or `ecosystem.json`.
 
 ### Unexpected token in JSON
