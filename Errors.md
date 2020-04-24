@@ -44,7 +44,7 @@ In your `.env` or `ecosystem.json`, the `ADMINS` and `KEEP` options need to have
 You can find this on [SteamRep](https://steamrep.com/) or on your [Backpack.tf profile](https://backpack.tf/my)
 
 ### Access denied
-Your steam accounts needs to be steam premium. You can do this by adding 5$ to your steam account [here](https://store.steampowered.com/steamaccount/addfunds)
+Your steam accounts need to be [steam premium](https://support.steampowered.com/kb_article.php?ref=3330-IAGK-7663). You can do this by adding 5$ to your steam account [here](https://store.steampowered.com/steamaccount/addfunds) (login as your bot steam account)
 
 ### Could not get account limitations
 As it says in the console with the message about the error, set `SKIP_ACCOUNT_LIMITATIONS` to `true` in your `.env` or `ecosystem.json`.
