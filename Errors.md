@@ -12,6 +12,7 @@ This page contains common errors and ways to fix them.
       - [.env](#env)
    - [Unknown SteamID input format](#unknown-steamid-input-format)
    - [Access denied](#access-denied)
+   - [Ratelimit exceeded](#ratelimit-exceeded)
    - [Could not get account limitations](#could-not-get-account-limitations)
    - [Unexpected token in JSON](#unexpected-token-in-json)
    
@@ -45,6 +46,9 @@ You can find this on [SteamRep](https://steamrep.com/) or on your [Backpack.tf p
 
 ### Access denied
 Your steam accounts need to be [steam premium](https://support.steampowered.com/kb_article.php?ref=3330-IAGK-7663). You can do this by adding 5$ to your steam account [here](https://store.steampowered.com/steamaccount/addfunds) (login as your bot steam account)
+
+### Ratelimit Exceeded
+You have logged in too many times (possibly due to it crashing and restarting too often). Stop the bot for an hour and then start it again.
 
 ### Could not get account limitations
 As it says in the console with the message about the error, set `SKIP_ACCOUNT_LIMITATIONS` to `true` in your `.env` or `ecosystem.json`.
