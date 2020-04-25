@@ -45,7 +45,7 @@ In your `.env` or `ecosystem.json`, the `ADMINS` and `KEEP` options need to have
 You can find this on [SteamRep](https://steamrep.com/) or on your [Backpack.tf profile](https://backpack.tf/my)
 
 ### Access denied
-Your steam accounts need to be [steam premium](https://support.steampowered.com/kb_article.php?ref=3330-IAGK-7663). You can do this by adding 5$ to your steam account [here](https://store.steampowered.com/steamaccount/addfunds) (login as your bot steam account)
+Your Steam account(s) needs to be [unlimited](https://support.steampowered.com/kb_article.php?ref=3330-IAGK-7663). To make your Steam account(s) unlimited you need to add $5 or more to the Steam account(s) [here](https://store.steampowered.com/steamaccount/addfunds) (remember to be logged into the bot(s)' account). If you're using another currency than USD, you might need to add more than $5 due to conversion rates.
 
 ### Ratelimit Exceeded
 You have logged in too many times (possibly due to it crashing and restarting too often). Stop the bot for an hour and then start it again.
