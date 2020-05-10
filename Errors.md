@@ -57,6 +57,8 @@ As it says in the console with the message about the error, set `SKIP_ACCOUNT_LI
 There are multiple cases where this may happen. If your error looks somewhat like this: ![https://i.imgur.com/mKMp3i5.png](https://i.imgur.com/mKMp3i5.png "error")  
 Then something went wrong with your `polldata.json` file. This is located in the `tf2-automatic/files/{your steamid}/` folder. Simply deleting it will fix the issue.
 
+If this issue is not solved by deleting your `polldata.json` file, check your `pricelist.json` file for corruption. Making a regular backup of your `pricelist.json` file is always recommended.
+
 If the error is bigger, and starts with 
 ```cmd
 SyntaxError: Unexpected token o in JSON at position 1
