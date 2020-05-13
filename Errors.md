@@ -67,3 +67,7 @@ SyntaxError: Unexpected token o in JSON at position 1
 ```
 Or something similar, then you did not set your `ALERTS` properly in your `.env` or `ecosystem.json`.  
 It is supposed to look like `["trade"]` or `["none"]`. This error usually happens if you forget the `[]` brackets.
+
+### Reason: Failed to accept mobile confirmation.
+The bot may produce this error when a user attempts to trade using the !buy or !sell commands.
+This issue occurs when SDA is left open. Please close SDA.
