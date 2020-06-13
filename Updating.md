@@ -1,10 +1,10 @@
-This page will go through how to update the bot. If you have not downloaded the bot, then go to https://github.com/Nicklason/tf2-automatic/wiki/Installation.
+This page will go through how to update the bot. If you have not downloaded the bot, then go to https://github.com/idinium96/tf2autobot/wiki/a.-Installation.
 
 # Updating the bot
 
 Open a command prompt or terminal and navigate to the tf2-automatic folder
 
-`cd Desktop/tf2-automatic` if the bot is installed on the desktop.
+`cd Desktop/tf2autobot` if the bot is installed on the desktop.
 
 Pull changes from remote repository
 
