@@ -42,7 +42,7 @@ MAKE SURE THE FILE IS NOT CALLED `config.env` OR `bot.env` OR ANYTHING. JUST `.e
 If your computer does not allow you to name it `.env`, simply call it `.env.` (with the extra `.`).
 
 ### Unknown SteamID input format
-In your `.env` or `ecosystem.json`, the `ADMINS` and `KEEP` options need to have valid SteamID64's in them. For example: `76561198144346135` is a valid SteamID64.  
+In your `.env` or `ecosystem.json`, the `ADMINS` and `KEEP` options need to have valid SteamID64's in them. For example: `"76561198144346135"` is a valid SteamID64.  
 You can find this on [SteamRep](https://steamrep.com/) or on your [Backpack.tf profile](https://backpack.tf/my)
 
 ### Access denied
