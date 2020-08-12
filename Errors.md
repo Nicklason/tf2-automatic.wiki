@@ -1,4 +1,3 @@
-# WORK IN PROGRESS
 This page contains common errors and ways to fix them.
 
 # Table of Contents
