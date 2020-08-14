@@ -32,7 +32,7 @@ Open a command prompt or terminal and navigate to where you want the bot to be l
 
 Use `git clone https://github.com/Nicklason/tf2-automatic.git --branch master` to clone the repository and choose the master branch. The master branch contains released code and is considered to be stable.
 
-Once it has been cloned a new folder will be made called `tf2-automatic`.
+Once it has been cloned a new folder will be made called `tf2-automatic`. Navigate to it using `cd tf2-automatic`.
 
 # Installing TypeScript
 
