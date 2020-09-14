@@ -10,6 +10,7 @@ This page contains common errors and ways to fix them.
       - [ecosystem.json](#ecosystemjson)
       - [.env](#env)
    - [Unknown SteamID input format](#unknown-steamid-input-format)
+   - [Cannot read property 'concat' of null](#cannot-read-property-concat-of-null)
    - [Access denied](#access-denied)
    - [Ratelimit exceeded](#ratelimit-exceeded)
    - [Could not get account limitations](#could-not-get-account-limitations)
@@ -43,6 +44,10 @@ If your computer does not allow you to name it `.env`, simply call it `.env.` (w
 ### Unknown SteamID input format
 In your `.env` or `ecosystem.json`, the `ADMINS` and `KEEP` options need to have valid SteamID64's in them. For example: `"76561198144346135"` is a valid SteamID64.  
 You can find this on [SteamRep](https://steamrep.com/) or on your [Backpack.tf profile](https://backpack.tf/my)
+
+### Cannot read property 'concat' of null
+The `ADMINS` and `KEEP` options are missing. This error usually appears after updating from V2 to V3.  
+In your `.env` or `ecosystem.json`, the `ADMINS` and `KEEP` options need to be an ARRAY `["steamid1"]` and **not** non existant or a STRING `"steamid1"`.
 
 ### Access denied
 Your Steam account(s) needs to be [unlimited](https://support.steampowered.com/kb_article.php?ref=3330-IAGK-7663). To make your Steam account(s) unlimited you need to add $5 or more to the Steam account(s) [here](https://store.steampowered.com/steamaccount/addfunds) (remember to be logged into the bot(s)' account). If you're using another currency than USD, you might need to add more than $5 due to conversion rates.
